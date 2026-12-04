@@ -1,7 +1,7 @@
 # ==========================================
 # 1. Environment & Sensitive Data (CRITICAL..)
 # ==========================================
-# Never commit credentials, tokens, or local configurations
+# Never commit credentials, tokens, or local configurations:
 .env
 .env.local
 .env.*.local
