@@ -8,7 +8,7 @@
 .
 ## Clone Repository.
 
-git clone ...
+git clone ....
 
 ## Build.
 
