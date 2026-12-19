@@ -15,7 +15,7 @@ import java.util.concurrent.*;
  *
  * Key improvements vs original:
  *  - Bounded ThreadPoolExecutor (4 threads, queue cap 500) — no unbounded queue
- *  - Tray icon with global Ctrl+Space hotkey simulation
+ *  - Tray icon with global Ctrl+Space hotkey simulation.
  *  - Clean shutdown hook (flushes index on exit)
  */
 public class Main {
