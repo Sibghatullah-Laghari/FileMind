@@ -7,7 +7,7 @@
 
 ## 🔍 Smart Search
 
-Search files instantly with sub‑millisecond response times..
+Search files instantly with sub‑millisecond response times...
 .
 - **Supported formats:** PDF, DOCX, DOC, XLSX, CSV, Java, Python, JavaScript, and many more via Apache Tika.
 - **Fuzzy matching:** Handles typos and partial matches automatically.
